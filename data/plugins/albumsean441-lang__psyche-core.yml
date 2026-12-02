@@ -1,0 +1,8 @@
+url: https://github.com/albumsean441-lang/psyche-core
+name: albumsean441-lang/psyche-core
+category: memory
+description:
+  en: Channel-agnostic LivingMemory v2 and Living Cognitive Engine for DeepSeek Harness with 7-state RSI, 3-tier cognitive distillation, Super-Agent cross-window continuity, and a built-in WebUI console.
+  zh: 面向 DeepSeek Harness 的渠道无关 LivingMemory v2 与活认知引擎插件，集成七状态递归自改进、三阶认知蒸馏、Super-Agent 跨窗状态协作与内置 WebUI 控制台。
+icon: https://raw.githubusercontent.com/albumsean441-lang/psyche-core/main/assets/icon-180.png
+tarball: https://github.com/albumsean441-lang/psyche-core/releases/download/v0.3.0/dsh-companion-lab-0.3.0.tgz
